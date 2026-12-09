@@ -1,6 +1,7 @@
 # Pre-entrega 1 - Curso CODERHOUSE Backend II
 
 ## Estructura
+```text
 proyecto-eventos/
 ├── src/
 │   ├── app.js
@@ -22,7 +23,7 @@ proyecto-eventos/
 ├── .gitignore
 ├── package.json
 └── README.md
-
+```
 
 ## Estudiante
 Katia Sotomayor
