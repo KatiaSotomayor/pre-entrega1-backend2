@@ -25,5 +25,13 @@ proyecto-eventos/
 └── README.md
 ```
 
+## Comandos
+
+### Launchear proyecto en desarrollo
+```bash
+npm run start:dev
+```
+
+
 ## Estudiante
 Katia Sotomayor
