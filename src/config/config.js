@@ -8,7 +8,7 @@ console.log('NODE_ENV:', process.env.NODE_ENV);
 console.log('MONGO_URL configurada:', Boolean(process.env.MONGO_URL));
 
 export const config = {
-    port: Number(process.env.PORT) || 3000,
+    port: process.env.PORT || 3000,
     nodeEnv: process.env.NODE_ENV ?? 'development',
     mongoUrl: process.env.MONGO_URL,
 }
