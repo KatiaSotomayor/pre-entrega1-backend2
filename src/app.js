@@ -8,6 +8,7 @@ const app = express();
 app.use(express.json());
 
 app.use('/api/health', healthRouter);
-app.use('/api/events', eventsRouter)
+app.use('/api/events', eventsRouter);
+app.use("/api/sessions", sessionsRouter);
 
 export default app;
