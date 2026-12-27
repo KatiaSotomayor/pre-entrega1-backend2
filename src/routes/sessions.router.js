@@ -1,9 +1,8 @@
 import { Router } from "express";
+import * as sessionsController from "../controllers/sessions.controller.js";
 
 const router = Router();
 
-router.get("/", (req, res) => {
-  res.json({ status: "success", message: "Sessions router activo" });
-});
+router.post("/register", sessionsController.register);
 
 export default router;
